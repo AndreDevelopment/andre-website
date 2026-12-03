@@ -25,15 +25,15 @@ export const skills = [
 
 export const work = [
   {
-    title: "Junior Full-Stack Developer",
+    title: "Full-Stack Developer",
     company: "DBG Canada",
     duration: "May 2024 – Present",
     duties: [
-      "Develop, test, and ship full-stack web features across internal administrative platforms and customer-facing reporting tools, owning tasks from technical scoping through production deployment.",
-      "Investigate, debug, and resolve complex production issues reported by operational teams and end-users, maintaining high system reliability across multi-facility environments.",
-      "Architect and optimize relational database schemas and SQL queries (MySQL/PostgreSQL) to support data-intensive reporting workflows and improve application response times.",
-      "Enforce code quality and maintainability through rigorous unit testing, peer code reviews, technical documentation, and adherence to secure coding standards for sensitive enterprise data.",
-      "Partner directly with cross-functional stakeholders to translate ambiguous business requirements into clean, well-scoped technical specifications.",
+      "Develop, test, and deploy full-stack MVC web applications using PHP (Laravel), MySQL, JavaScript, Bootstrap, and HTML/CSS to support multi-facility manufacturing operations and internal reporting workflows.",
+      "Engineer real-time telemetry integrations utilizing Redis and WebSocket communication to ingest, process, and display live torque and pressure metrics from shop-floor PLCs.",
+      "Implement application security controls across administrative and production modules, including Role-Based Access Control (RBAC), token-based request authentication, and parameterized SQL queries.",
+      "Refactored redundant MySQL/Eloquent ORM reporting queries by eliminating unnecessary joins and consolidating filters onto a reusable base query, cutting response times from 45s to <1s.",
+      "Collaborate directly with cross-functional operational stakeholders in an Agile/Scrum environment to translate ambiguous business requirements into scoped technical specifications and production releases.",
     ],
   },
   // {
